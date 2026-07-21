@@ -1,0 +1,103 @@
+.knowledge-map {
+  padding: var(--spacing-lg);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+}
+
+.knowledge-map__title {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--color-secondary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.knowledge-map__subtitle {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-lg);
+}
+
+.knowledge-map__categories {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.knowledge-map__category {
+  background-color: var(--color-background);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+}
+
+.knowledge-map__category-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-sm);
+}
+
+.knowledge-map__category-name {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.knowledge-map__category-count {
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  color: var(--color-primary);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  background-color: rgba(255, 107, 53, 0.1);
+  border-radius: var(--radius-full);
+}
+
+.knowledge-map__category-sentences {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.knowledge-map__sentence {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-sm);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid;
+  font-size: var(--font-size-xs);
+}
+
+.knowledge-map__sentence-text {
+  font-family: var(--font-family-en);
+  color: var(--color-text);
+}
+
+.knowledge-map__sentence-answer {
+  font-family: var(--font-family-en);
+  color: var(--color-success);
+  font-weight: 500;
+}
+
+.knowledge-map__legend {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-lg);
+  padding-top: var(--spacing-md);
+  border-top: 1px solid var(--color-border);
+}
+
+.knowledge-map__legend-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+}
+
+.knowledge-map__legend-color {
+  width: 12px;
+  height: 12px;
+  border-radius: var(--radius-sm);
+}

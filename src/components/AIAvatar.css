@@ -1,0 +1,38 @@
+.ai-avatar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  background: linear-gradient(135deg, var(--color-secondary-light), var(--color-secondary));
+  box-shadow: var(--shadow-md);
+}
+
+.ai-avatar--small {
+  font-size: 20px;
+}
+
+.ai-avatar--medium {
+  font-size: 32px;
+}
+
+.ai-avatar--large {
+  font-size: 48px;
+}
+
+.ai-avatar__emoji {
+  position: relative;
+  z-index: 1;
+  line-height: 1;
+}
+
+.ai-avatar__pulse {
+  position: absolute;
+  inset: -4px;
+  border-radius: var(--radius-full);
+  border: 3px solid var(--color-primary);
+}
+
+.ai-avatar--speaking {
+  box-shadow: var(--shadow-lg), 0 0 20px rgba(255, 107, 53, 0.3);
+}

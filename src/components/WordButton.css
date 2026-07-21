@@ -1,0 +1,61 @@
+.word-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-sm) var(--spacing-md);
+  margin: var(--spacing-xs);
+  font-family: var(--font-family-en);
+  font-size: var(--font-size-lg);
+  font-weight: 500;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.word-button:hover:not(.word-button--disabled) {
+  border-color: var(--color-primary);
+  background-color: rgba(255, 107, 53, 0.05);
+}
+
+.word-button--selected {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary);
+  color: white;
+  box-shadow: var(--shadow-sm);
+}
+
+.word-button--correct {
+  border-color: var(--color-success);
+  background-color: var(--color-success);
+  color: white;
+  animation: correctPop 0.4s ease;
+}
+
+.word-button--wrong {
+  border-color: var(--color-error);
+  background-color: var(--color-error);
+  color: white;
+  animation: wrongShake 0.4s ease;
+}
+
+.word-button--disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@keyframes correctPop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+@keyframes wrongShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-8px); }
+  75% { transform: translateX(8px); }
+}
